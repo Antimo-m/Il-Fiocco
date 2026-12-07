@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Il Fiocco — E-commerce &amp; Management System</title>
+  <desc id="desc">Banner color crema con accenti salvia e cipria, fiocco stilizzato e titolo marrone.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#FAF5EE"/>
+      <stop offset="1" stop-color="#EFE1D1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .intro { animation: reveal 1.2s ease-out both; }
+      @keyframes reveal { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+    }
+  </style>
+  <rect x="1" y="1" width="1198" height="298" rx="26" fill="url(#paper)" stroke="#DCC9B6" stroke-width="2"/>
+  <path d="M1 223 C140 178 245 304 408 278 C557 254 618 222 785 249 C950 277 1056 211 1199 237 V273 Q1199 299 1173 299 H27 Q1 299 1 273Z" fill="#D9E5D8"/>
+  <path d="M1 250 C152 214 252 309 419 286 C591 263 634 257 798 278 C966 299 1093 244 1199 264 V273 Q1199 299 1173 299 H27 Q1 299 1 273Z" fill="#C5D6C5"/>
+  <g fill="#D5ADA8" opacity=".8">
+    <circle cx="90" cy="58" r="4"/><circle cx="1067" cy="190" r="4"/><circle cx="1104" cy="57" r="5"/>
+  </g>
+  <g fill="none" stroke="#A3B6A1" stroke-width="2" opacity=".85">
+    <path d="M100 187 Q130 139 132 111 M119 155 Q92 148 88 126 Q116 127 119 155 M129 130 Q148 106 164 112 Q156 136 129 130"/>
+    <path d="M1092 128 Q1060 91 1054 65 M1067 94 Q1040 93 1032 74 Q1058 72 1067 94 M1061 83 Q1086 77 1098 94 Q1077 101 1061 83"/>
+  </g>
+  <g class="intro">
+    <g transform="translate(600 49)" fill="none" stroke="#A77871" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-5 0 C-47 -31 -57 -10 -46 7 C-39 19 -19 11 -5 3 M5 0 C47 -31 57 -10 46 7 C39 19 19 11 5 3 M-4 4 C-6 15 -13 26 -26 31 M4 4 C6 15 13 26 26 31"/>
+      <rect x="-5" y="-4" width="10" height="10" rx="3" fill="#A77871" stroke="none"/>
+    </g>
+    <g text-anchor="middle" fill="#5A4035">
+      <text x="600" y="133" font-family="Georgia, 'Times New Roman', serif" font-size="68">Il Fiocco</text>
+      <text x="600" y="168" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" letter-spacing="3.1">E-COMMERCE &amp; MANAGEMENT SYSTEM</text>
+      <text x="600" y="201" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#776356">Custom web application · 2026</text>
+    </g>
+    <g transform="translate(600 225)">
+      <circle cx="-24" cy="0" r="3" fill="#A77871"/><circle cx="0" cy="0" r="3" fill="#859E82"/><circle cx="24" cy="0" r="3" fill="#A77871"/>
+    </g>
+  </g>
+</svg>
